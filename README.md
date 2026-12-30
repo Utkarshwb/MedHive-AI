@@ -1,14 +1,16 @@
-# MedHive AI
+<img src="./assets/medhive.svg" width="100%" alt="MedHive AI · Personalised federated learning for tumour tissue classification" />
 
-**Personalised federated learning for tumour tissue classification across hospitals**
+<p align="center">
+  <strong>MP-06.2 · Federated Learning Across Simulated Hospitals</strong><br/>
+  Sanjivani University, Kopargaon · School of Engineering and Technology<br/>
+  Department of Artificial Intelligence and Data Science · Third Year B.Tech. · 2026–27
+</p>
 
-Sanjivani University, Kopargaon · School of Engineering and Technology<br>
-Department of Artificial Intelligence and Data Science · Third Year B.Tech. · 2026–27<br>
-**MP-06.2** · Federated Learning Across Simulated Hospitals · **Initial guide review**
+<p align="center">
+  Utkarsh Bhosle &nbsp; · &nbsp; Meet Joshi &nbsp; · &nbsp; Parth Shinde &nbsp; · &nbsp; Rushikesh Kolhe
+</p>
 
-**Team** · Utkarsh Bhosle · Meet Joshi · Parth Shinde · Rushikesh Kolhe
-
-> **Research question**<br>
+> **Initial guide review · Research proposal**<br>
 > If three hospitals train a model together, does each hospital benefit? When performance falls at one site, can adapting just the final layer recover that loss?
 
 [Problem](#problem-statement) · [Dataset and licence](#dataset-and-licence) · [Approach](#proposed-solution) · [Evaluation](#evaluation-plan) · [Technology](#technology-stack) · [Roadmap](#delivery-plan) · [References](#research-references)
@@ -27,6 +29,8 @@ A shared model can improve average performance while making predictions worse at
 
 ## Dataset and licence
 
+<img src="./assets/dataset.svg" width="100%" alt="CAMELYON17-WILDS uses 96 × 96 patches with labels based on the central 32 × 32 pixels. Sites 0, 3 and 4 train, site 1 validates and site 2 tests." />
+
 | Item | Selection |
 |---|---|
 | Dataset | [CAMELYON17-WILDS v1.0](https://huggingface.co/datasets/pangwei/wilds-camelyon17), derived from the [CAMELYON17 challenge](https://camelyon17.grand-challenge.org/Data/) [1, 2] |
@@ -35,7 +39,8 @@ A shared model can improve average performance while making predictions worse at
 | Input and target | Each RGB patch is 96 × 96 pixels. The positive label means the central 32 × 32 pixels contain tumour tissue. |
 | Reason for selection | Hospital identifiers preserve real differences in slide preparation and imaging. A random split across clients would obscure those differences. |
 
-### How the five hospitals will be used
+<details>
+<summary><strong>Hospital assignments and leakage checks</strong></summary>
 
 | WILDS centre IDs | Role | Permitted use |
 |---|---|---|
@@ -45,23 +50,13 @@ A shared model can improve average performance while making predictions worse at
 
 We will preserve the [official WILDS centre assignments](https://github.com/p-lambda/wilds/blob/main/wilds/datasets/camelyon17_dataset.py). The additional within-site holdouts are a MedHive experiment. Before training we will audit patient and slide IDs, duplicate patches and class counts across partitions. We will record the split rules, seed and actual sample counts in `DATA_CARD.md`. Any reduced training subset will be identified explicitly.
 
+</details>
+
 ## Proposed solution
 
-```mermaid
-flowchart TB
-    S["Flower coordinator · shared CNN"]
-    A["Hospital 0 · local images"]
-    B["Hospital 3 · local images"]
-    C["Hospital 4 · local images"]
-    S -->|Shared weights| A
-    S -->|Shared weights| B
-    S -->|Shared weights| C
-    A -->|Model update| S
-    B -->|Model update| S
-    C -->|Model update| S
-    S --> R["Round log · performance and bytes transferred"]
-    R --> D["Dashboard · comparison by hospital"]
-```
+<img src="./assets/architecture.svg" width="100%" alt="Three clients train locally and send updates to Flower. The server checks and averages the updates, then distributes new weights. Each site compares its local, shared and adapted models on the same holdout." />
+
+### Training and evaluation steps
 
 1. **Establish baselines.** Measure a majority-class predictor and logistic regression on colour histograms. Train the same small convolutional neural network (CNN) separately at each site and on pooled public training data. Pooling is restricted to the centralised benchmark.
 2. **Train collaboratively.** The coordinator sends identical weights to each client. Each client trains locally and returns its update and sample count. FedAvg weights each update by its training sample count [3]. Images stay with the simulated client during this workflow.
@@ -79,7 +74,9 @@ Collaboration benefit = shared AUROC − local-only AUROC
 Personalisation gain  = adapted AUROC − shared AUROC
 ```
 
-A negative collaboration benefit signals potential harm at that site. For example, if the shared model loses 0.04 AUROC at one hospital and adaptation restores 0.03, the site still trails its local baseline by 0.01. These figures only illustrate the calculation. We will report changes within seed-to-seed variation as inconclusive.
+A negative value means the shared model scored below the hospital’s local model. We will report changes within seed-to-seed variation as inconclusive.
+
+<img src="./assets/recovery.svg" width="100%" alt="Illustrative example only. The shared model loses 0.04 AUROC and adaptation restores 0.03, leaving a 0.01 gap to the local model." />
 
 | Question | Evidence to report |
 |---|---|
@@ -92,7 +89,12 @@ Use the same split and model architecture for the CNN comparisons. Run at least 
 
 ### Results status
 
-**No medical-image experiments have been run for this review.** The table defines what the team will report. Dashes indicate pending measurements. The final column covers model exchange only.
+**No medical-image experiments have been run for this review.** The example above only demonstrates the calculation.
+
+<details>
+<summary><strong>Planned results table</strong></summary>
+
+The table defines what the team will report. Dashes indicate pending measurements. The final column covers model exchange only.
 
 | Training method | Mean site AUROC | Worst site AUROC | External accuracy | MB per round |
 |---|---:|---:|---:|---:|
@@ -102,6 +104,8 @@ Use the same split and model architecture for the CNN comparisons. Run at least 
 | FedProx | — | — | — | — |
 | FedAvg with local adaptation | — | — | N/A | — |
 | FedAvg with differential privacy | — | — | — | — |
+
+</details>
 
 ## Current challenges and limitations
 
@@ -143,7 +147,7 @@ This initial submission contains the proposal. There is no medical training comm
 
 We will keep images, model weights and secrets out of Git. Each experiment will record the configuration, seed, code revision, metrics and notes. The team will document third-party licences and verification steps in the project records.
 
-**Tooling disclosure.** The team used OpenAI Codex to draft this proposal and check dataset documentation and references.
+**Tooling disclosure.** The team used OpenAI Codex to draft this proposal, draw the diagrams and check dataset documentation and references.
 
 ## Research references
 

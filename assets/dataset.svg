@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="417" viewBox="0 0 1200 417" role="img" aria-labelledby="title description">
+<title id="title">The five-hospital split</title><desc id="description">Three centres train, one validates and one tests. The central region of each patch determines its label.</desc>
+<defs>
+<pattern id="paper" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0V31" fill="none" stroke="#ab9660" stroke-opacity=".13"/></pattern>
+<linearGradient id="cream" x2=".6" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#fbf3df"/></linearGradient>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#152e50"/></marker>
+</defs>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1200" height="417" rx="0" fill="url(#cream)" />
+<rect x="0" y="0" width="1200" height="417" rx="0" fill="url(#paper)" />
+<rect x="0" y="0" width="1200" height="5" rx="0" fill="#dcaa31" />
+<text x="39" y="42" text-anchor="start" font-weight="700" font-size="16" fill="#895917" letter-spacing="2.35" >01   /   DATA DESIGN</text>
+<text x="37" y="86" text-anchor="start" font-weight="700" font-size="36" fill="#152e50" letter-spacing="-0.55" >Five hospitals, three training clients</text>
+<text x="39" y="119" text-anchor="start" font-weight="400" font-size="20" fill="#435775" letter-spacing="0" >CAMELYON17-WILDS v1.0    ·    455,954 labelled patches    ·    CC0 1.0</text>
+<rect x="34" y="148" width="365" height="238" rx="14" fill="#f8eaf1" stroke="#9195a0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="421" y="148" width="746" height="238" rx="14" fill="#edf3fb" stroke="#9195a0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="54" y="181" text-anchor="start" font-weight="700" font-size="21" fill="#152e50" letter-spacing="0" >How to read a patch</text>
+<rect x="55" y="205" width="133" height="133" rx="2" fill="#eac7dc" />
+<ellipse cx="104" cy="217" rx="5" ry="2" transform="rotate(141 104 217)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="132" cy="252" rx="4" ry="2" transform="rotate(131 132 252)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="109" cy="287" rx="2" ry="2" transform="rotate(107 109 287)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="181" cy="222" rx="2" ry="2" transform="rotate(67 181 222)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="151" cy="278" rx="2" ry="2" transform="rotate(80 151 278)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="88" cy="239" rx="4" ry="2" transform="rotate(113 88 239)" fill="#935794" opacity=".78"/>
+<ellipse cx="63" cy="280" rx="4" ry="2" transform="rotate(90 63 280)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="130" cy="282" rx="3" ry="2" transform="rotate(61 130 282)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="75" cy="251" rx="2" ry="2" transform="rotate(92 75 251)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="124" cy="278" rx="4" ry="2" transform="rotate(24 124 278)" fill="#935794" opacity=".78"/>
+<ellipse cx="177" cy="298" rx="4" ry="2" transform="rotate(55 177 298)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="154" cy="223" rx="5" ry="2" transform="rotate(154 154 223)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="145" cy="320" rx="4" ry="2" transform="rotate(61 145 320)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="104" cy="277" rx="2" ry="2" transform="rotate(123 104 277)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="131" cy="308" rx="5" ry="2" transform="rotate(66 131 308)" fill="#935794" opacity=".78"/>
+<ellipse cx="136" cy="223" rx="3" ry="2" transform="rotate(97 136 223)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="91" cy="332" rx="3" ry="2" transform="rotate(113 91 332)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="184" cy="230" rx="2" ry="2" transform="rotate(19 184 230)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="124" cy="313" rx="5" ry="2" transform="rotate(111 124 313)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="176" cy="306" rx="2" ry="2" transform="rotate(155 176 306)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="174" cy="291" rx="5" ry="2" transform="rotate(163 174 291)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="165" cy="211" rx="3" ry="2" transform="rotate(54 165 211)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="114" cy="334" rx="3" ry="2" transform="rotate(45 114 334)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="176" cy="234" rx="3" ry="2" transform="rotate(25 176 234)" fill="#935794" opacity=".78"/>
+<ellipse cx="152" cy="309" rx="4" ry="2" transform="rotate(135 152 309)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="72" cy="243" rx="5" ry="2" transform="rotate(0 72 243)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="112" cy="217" rx="4" ry="2" transform="rotate(5 112 217)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="64" cy="226" rx="3" ry="2" transform="rotate(130 64 226)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="84" cy="309" rx="5" ry="2" transform="rotate(135 84 309)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="131" cy="281" rx="2" ry="2" transform="rotate(18 131 281)" fill="#935794" opacity=".78"/>
+<ellipse cx="165" cy="228" rx="4" ry="2" transform="rotate(162 165 228)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="171" cy="288" rx="3" ry="2" transform="rotate(15 171 288)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="74" cy="211" rx="2" ry="2" transform="rotate(77 74 211)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="171" cy="279" rx="4" ry="2" transform="rotate(61 171 279)" fill="#935794" opacity=".78"/>
+<ellipse cx="129" cy="283" rx="4" ry="2" transform="rotate(158 129 283)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="131" cy="271" rx="4" ry="2" transform="rotate(142 131 271)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="181" cy="223" rx="5" ry="2" transform="rotate(106 181 223)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="175" cy="247" rx="5" ry="2" transform="rotate(153 175 247)" fill="#935794" opacity=".78"/>
+<ellipse cx="67" cy="333" rx="2" ry="2" transform="rotate(118 67 333)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="164" cy="211" rx="5" ry="2" transform="rotate(144 164 211)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="159" cy="310" rx="4" ry="2" transform="rotate(125 159 310)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="155" cy="240" rx="4" ry="2" transform="rotate(84 155 240)" fill="#935794" opacity=".78"/>
+<ellipse cx="118" cy="211" rx="2" ry="2" transform="rotate(171 118 211)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="179" cy="267" rx="4" ry="2" transform="rotate(163 179 267)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="182" cy="280" rx="3" ry="2" transform="rotate(173 182 280)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="64" cy="307" rx="4" ry="2" transform="rotate(138 64 307)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="108" cy="217" rx="2" ry="2" transform="rotate(133 108 217)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="127" cy="304" rx="4" ry="2" transform="rotate(148 127 304)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="111" cy="307" rx="3" ry="2" transform="rotate(161 111 307)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="184" cy="329" rx="2" ry="2" transform="rotate(131 184 329)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="110" cy="331" rx="4" ry="2" transform="rotate(137 110 331)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="167" cy="222" rx="2" ry="2" transform="rotate(159 167 222)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="105" cy="215" rx="4" ry="2" transform="rotate(149 105 215)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="177" cy="259" rx="4" ry="2" transform="rotate(65 177 259)" fill="#935794" opacity=".78"/>
+<ellipse cx="96" cy="235" rx="5" ry="2" transform="rotate(169 96 235)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="115" cy="328" rx="5" ry="2" transform="rotate(81 115 328)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="78" cy="283" rx="5" ry="2" transform="rotate(0 78 283)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="113" cy="319" rx="5" ry="2" transform="rotate(133 113 319)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="137" cy="313" rx="4" ry="2" transform="rotate(75 137 313)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="97" cy="224" rx="3" ry="2" transform="rotate(108 97 224)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="122" cy="263" rx="3" ry="2" transform="rotate(128 122 263)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="99" cy="280" rx="2" ry="2" transform="rotate(155 99 280)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="168" cy="332" rx="5" ry="2" transform="rotate(157 168 332)" fill="#935794" opacity=".78"/>
+<ellipse cx="146" cy="298" rx="5" ry="2" transform="rotate(10 146 298)" fill="#935794" opacity=".78"/>
+<ellipse cx="137" cy="327" rx="3" ry="2" transform="rotate(159 137 327)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="121" cy="261" rx="2" ry="2" transform="rotate(57 121 261)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="81" cy="328" rx="5" ry="2" transform="rotate(1 81 328)" fill="#935794" opacity=".78"/>
+<ellipse cx="154" cy="218" rx="5" ry="2" transform="rotate(0 154 218)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="122" cy="303" rx="5" ry="2" transform="rotate(161 122 303)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="152" cy="224" rx="5" ry="2" transform="rotate(26 152 224)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="160" cy="262" rx="5" ry="2" transform="rotate(140 160 262)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="168" cy="288" rx="3" ry="2" transform="rotate(170 168 288)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="119" cy="265" rx="2" ry="2" transform="rotate(101 119 265)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="114" cy="304" rx="3" ry="2" transform="rotate(80 114 304)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="167" cy="218" rx="3" ry="2" transform="rotate(124 167 218)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="142" cy="292" rx="2" ry="2" transform="rotate(64 142 292)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="160" cy="333" rx="2" ry="2" transform="rotate(91 160 333)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="109" cy="288" rx="2" ry="2" transform="rotate(153 109 288)" fill="#935794" opacity=".78"/>
+<ellipse cx="125" cy="291" rx="3" ry="2" transform="rotate(129 125 291)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="150" cy="318" rx="4" ry="2" transform="rotate(128 150 318)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="175" cy="280" rx="2" ry="2" transform="rotate(73 175 280)" fill="#935794" opacity=".78"/>
+<ellipse cx="121" cy="298" rx="3" ry="2" transform="rotate(103 121 298)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="59" cy="284" rx="5" ry="2" transform="rotate(155 59 284)" fill="#935794" opacity=".78"/>
+<ellipse cx="139" cy="331" rx="4" ry="2" transform="rotate(27 139 331)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="67" cy="229" rx="2" ry="2" transform="rotate(61 67 229)" fill="#935794" opacity=".78"/>
+<ellipse cx="69" cy="227" rx="3" ry="2" transform="rotate(42 69 227)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="70" cy="225" rx="5" ry="2" transform="rotate(89 70 225)" fill="#a15b9a" opacity=".78"/>
+<ellipse cx="182" cy="262" rx="4" ry="2" transform="rotate(140 182 262)" fill="#935794" opacity=".78"/>
+<ellipse cx="145" cy="326" rx="4" ry="2" transform="rotate(23 145 326)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="72" cy="213" rx="3" ry="2" transform="rotate(143 72 213)" fill="#935794" opacity=".78"/>
+<ellipse cx="182" cy="251" rx="2" ry="2" transform="rotate(81 182 251)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="123" cy="278" rx="4" ry="2" transform="rotate(133 123 278)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="140" cy="265" rx="5" ry="2" transform="rotate(173 140 265)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="152" cy="271" rx="2" ry="2" transform="rotate(49 152 271)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="65" cy="285" rx="5" ry="2" transform="rotate(25 65 285)" fill="#d085b9" opacity=".78"/>
+<ellipse cx="157" cy="283" rx="2" ry="2" transform="rotate(24 157 283)" fill="#bc789a" opacity=".78"/>
+<ellipse cx="114" cy="303" rx="2" ry="2" transform="rotate(85 114 303)" fill="#935794" opacity=".78"/>
+<rect x="99" y="249" width="45" height="45" rx="0" fill="#ffdf82" fill-opacity=".46" stroke="#733351" stroke-width="3"/>
+<path d="M145 270h33l23-38h9" fill="none" stroke="#b63761" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="146" cy="270" r="4" fill="#b63761" />
+<text x="215" y="230" text-anchor="start" font-weight="700" font-size="20" fill="#152e50" letter-spacing="0" >32 × 32 centre</text>
+<text x="215" y="258" text-anchor="start" font-weight="400" font-size="18" fill="#263e60" letter-spacing="0" >Tumour tissue</text>
+<text x="215" y="282" text-anchor="start" font-weight="400" font-size="18" fill="#263e60" letter-spacing="0" >in this area gives</text>
+<text x="215" y="306" text-anchor="start" font-weight="400" font-size="18" fill="#263e60" letter-spacing="0" >a positive label.</text>
+<text x="56" y="365" text-anchor="start" font-weight="400" font-size="17" fill="#435775" letter-spacing="0" >96 × 96 RGB patch  ·  schematic</text>
+<text x="443" y="181" text-anchor="start" font-weight="700" font-size="21" fill="#152e50" letter-spacing="0" >Split by hospital, then check patient IDs</text>
+<path d="M444 211l8 -8h127l-8 8Z" fill="#749ecb" />
+<path d="M571 211l8 -8v72l-8 8Z" fill="#184677" />
+<rect x="444" y="211" width="127" height="72" rx="0" fill="#2365ad" />
+<text x="507.5" y="246.0" text-anchor="middle" font-weight="700" font-size="21" fill="#fff" letter-spacing="0" >Site 0</text>
+<text x="507.5" y="270.0" text-anchor="middle" font-weight="400" font-size="18" fill="#fff" letter-spacing="0" >Train</text>
+<path d="M591 211l8 -8h127l-8 8Z" fill="#749ecb" />
+<path d="M718 211l8 -8v72l-8 8Z" fill="#184677" />
+<rect x="591" y="211" width="127" height="72" rx="0" fill="#2365ad" />
+<text x="654.5" y="246.0" text-anchor="middle" font-weight="700" font-size="21" fill="#fff" letter-spacing="0" >Site 3</text>
+<text x="654.5" y="270.0" text-anchor="middle" font-weight="400" font-size="18" fill="#fff" letter-spacing="0" >Train</text>
+<path d="M738 211l8 -8h127l-8 8Z" fill="#749ecb" />
+<path d="M865 211l8 -8v72l-8 8Z" fill="#184677" />
+<rect x="738" y="211" width="127" height="72" rx="0" fill="#2365ad" />
+<text x="801.5" y="246.0" text-anchor="middle" font-weight="700" font-size="21" fill="#fff" letter-spacing="0" >Site 4</text>
+<text x="801.5" y="270.0" text-anchor="middle" font-weight="400" font-size="18" fill="#fff" letter-spacing="0" >Train</text>
+<path d="M889 211l8 -8h117l-8 8Z" fill="#68a9a3" />
+<path d="M1006 211l8 -8v72l-8 8Z" fill="#0a524b" />
+<rect x="889" y="211" width="117" height="72" rx="0" fill="#0f776d" />
+<text x="947.5" y="246.0" text-anchor="middle" font-weight="700" font-size="21" fill="#fff" letter-spacing="0" >Site 1</text>
+<text x="947.5" y="270.0" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Validate</text>
+<path d="M1028 211l8 -8h108l-8 8Z" fill="#a18fc2" />
+<path d="M1136 211l8 -8v72l-8 8Z" fill="#49366d" />
+<rect x="1028" y="211" width="108" height="72" rx="0" fill="#6a4e9e" />
+<text x="1082.0" y="246.0" text-anchor="middle" font-weight="700" font-size="21" fill="#fff" letter-spacing="0" >Site 2</text>
+<text x="1082.0" y="270.0" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Test</text>
+<path d="M447 296v9h416v-9" fill="none" stroke="#2365ad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="655" y="333" text-anchor="middle" font-weight="700" font-size="18" fill="#152e50" letter-spacing="0" >Keep a local holdout at each site.</text>
+<text x="655" y="359" text-anchor="middle" font-weight="400" font-size="17" fill="#435775" letter-spacing="0" >Compare on the same patients.</text>
+<text x="1014" y="332" text-anchor="middle" font-weight="700" font-size="18" fill="#152e50" letter-spacing="0" >Keep both out of training.</text>
+<text x="1014" y="358" text-anchor="middle" font-weight="400" font-size="17" fill="#435775" letter-spacing="0" >Test once in Week 11.</text>
+</g></svg>

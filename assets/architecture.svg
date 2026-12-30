@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title description">
+<title id="title">A federated training round</title><desc id="description">The coordinator sends weights to three sites, combines their updates and returns a shared model. Evaluation compares three versions for each site.</desc>
+<defs>
+<pattern id="paper" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0V31" fill="none" stroke="#ab9660" stroke-opacity=".13"/></pattern>
+<linearGradient id="cream" x2=".6" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#fbf3df"/></linearGradient>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#152e50"/></marker>
+</defs>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1200" height="900" rx="0" fill="url(#cream)" />
+<rect x="0" y="0" width="1200" height="900" rx="0" fill="url(#paper)" />
+<rect x="0" y="0" width="1200" height="5" rx="0" fill="#dcaa31" />
+<text x="39" y="42" text-anchor="start" font-weight="700" font-size="16" fill="#895917" letter-spacing="2.35" >02   /   PROPOSED ARCHITECTURE</text>
+<text x="37" y="86" text-anchor="start" font-weight="700" font-size="36" fill="#152e50" letter-spacing="-0.55" >How the hospitals train together</text>
+<text x="39" y="119" text-anchor="start" font-weight="400" font-size="20" fill="#435775" letter-spacing="0" >Each hospital keeps its images locally. The coordinator receives model updates and sample counts.</text>
+<rect x="34" y="147" width="1132" height="155" rx="14" fill="#eaf2fc" stroke="#9195a0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="70" cy="176" r="13" fill="#152e50" />
+<text x="70" y="181" text-anchor="middle" font-weight="700" font-size="15" fill="white" letter-spacing="0" >1</text>
+<text x="92" y="182" text-anchor="start" font-weight="700" font-size="18" fill="#263e60" letter-spacing="0" >Each client starts from the same CNN weights and trains on its own images.</text>
+<path d="M89 210l8 -8h280l-8 8Z" fill="#749ecb" />
+<path d="M369 210l8 -8v70l-8 8Z" fill="#184677" />
+<rect x="89" y="210" width="280" height="70" rx="0" fill="#2365ad" />
+<text x="229.0" y="244.0" text-anchor="middle" font-weight="700" font-size="23" fill="#fff" letter-spacing="0" >Hospital 0</text>
+<text x="229.0" y="268.0" text-anchor="middle" font-weight="400" font-size="18" fill="#fff" letter-spacing="0" >Local CNN training</text>
+<g transform="translate(121 244) scale(0.65)">
+<rect x="-14" y="-23" width="28" height="46" rx="1" fill="#fffbec" />
+<rect x="-25" y="-6" width="50" height="29" rx="1" fill="#fffbec" />
+<path d="M-2 -19h4v5h5v4h-5v5h-4v-5h-5v-4h5Z" fill="#2365ad" />
+<rect x="-19" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-19" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-9" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-9" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="5" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="5" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="15" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="15" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-3" y="9" width="6" height="14" rx="0" fill="#2365ad" />
+</g>
+<path d="M229 280V325" fill="none" stroke="#152e50" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M455 210l8 -8h280l-8 8Z" fill="#749ecb" />
+<path d="M735 210l8 -8v70l-8 8Z" fill="#184677" />
+<rect x="455" y="210" width="280" height="70" rx="0" fill="#2365ad" />
+<text x="595.0" y="244.0" text-anchor="middle" font-weight="700" font-size="23" fill="#fff" letter-spacing="0" >Hospital 3</text>
+<text x="595.0" y="268.0" text-anchor="middle" font-weight="400" font-size="18" fill="#fff" letter-spacing="0" >Local CNN training</text>
+<g transform="translate(487 244) scale(0.65)">
+<rect x="-14" y="-23" width="28" height="46" rx="1" fill="#fffbec" />
+<rect x="-25" y="-6" width="50" height="29" rx="1" fill="#fffbec" />
+<path d="M-2 -19h4v5h5v4h-5v5h-4v-5h-5v-4h5Z" fill="#2365ad" />
+<rect x="-19" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-19" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-9" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-9" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="5" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="5" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="15" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="15" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-3" y="9" width="6" height="14" rx="0" fill="#2365ad" />
+</g>
+<path d="M595 280V325" fill="none" stroke="#152e50" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M821 210l8 -8h280l-8 8Z" fill="#749ecb" />
+<path d="M1101 210l8 -8v70l-8 8Z" fill="#184677" />
+<rect x="821" y="210" width="280" height="70" rx="0" fill="#2365ad" />
+<text x="961.0" y="244.0" text-anchor="middle" font-weight="700" font-size="23" fill="#fff" letter-spacing="0" >Hospital 4</text>
+<text x="961.0" y="268.0" text-anchor="middle" font-weight="400" font-size="18" fill="#fff" letter-spacing="0" >Local CNN training</text>
+<g transform="translate(853 244) scale(0.65)">
+<rect x="-14" y="-23" width="28" height="46" rx="1" fill="#fffbec" />
+<rect x="-25" y="-6" width="50" height="29" rx="1" fill="#fffbec" />
+<path d="M-2 -19h4v5h5v4h-5v5h-4v-5h-5v-4h5Z" fill="#2365ad" />
+<rect x="-19" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-19" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-9" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-9" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="5" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="5" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="15" y="0" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="15" y="9" width="4" height="5" rx="0.5" fill="#2365ad" />
+<rect x="-3" y="9" width="6" height="14" rx="0" fill="#2365ad" />
+</g>
+<path d="M961 280V325" fill="none" stroke="#152e50" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M229 325H961" fill="none" stroke="#152e50" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="229" cy="325" r="4.6" fill="#dda630" />
+<circle cx="595" cy="325" r="4.6" fill="#dda630" />
+<circle cx="961" cy="325" r="4.6" fill="#dda630" />
+<rect x="34" y="351" width="1132" height="177" rx="14" fill="#f9f1dd" stroke="#9195a0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="70" cy="377" r="13" fill="#152e50" />
+<text x="70" y="382" text-anchor="middle" font-weight="700" font-size="15" fill="white" letter-spacing="0" >2</text>
+<text x="92" y="383" text-anchor="start" font-weight="700" font-size="18" fill="#263e60" letter-spacing="0" >Flower coordinates the FedAvg and FedProx experiments.</text>
+<path d="M595 328V349" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M69 414l8 -8h222l-8 8Z" fill="#68a9a3" />
+<path d="M291 414l8 -8v73l-8 8Z" fill="#0a524b" />
+<rect x="69" y="414" width="222" height="73" rx="0" fill="#0f776d" />
+<text x="180.0" y="449.5" text-anchor="middle" font-weight="700" font-size="22" fill="#fff" letter-spacing="0" >Collect updates</text>
+<text x="180.0" y="473.5" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Weights + counts</text>
+<path d="M345 414l8 -8h220l-8 8Z" fill="#68a9a3" />
+<path d="M565 414l8 -8v73l-8 8Z" fill="#0a524b" />
+<rect x="345" y="414" width="220" height="73" rx="0" fill="#0f776d" />
+<text x="455.0" y="449.5" text-anchor="middle" font-weight="700" font-size="22" fill="#fff" letter-spacing="0" >Validate</text>
+<text x="455.0" y="473.5" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Shape + finite values</text>
+<path d="M620 414l8 -8h224l-8 8Z" fill="#a18fc2" />
+<path d="M844 414l8 -8v73l-8 8Z" fill="#49366d" />
+<rect x="620" y="414" width="224" height="73" rx="0" fill="#6a4e9e" />
+<text x="732.0" y="449.5" text-anchor="middle" font-weight="700" font-size="22" fill="#fff" letter-spacing="0" >Aggregate</text>
+<text x="732.0" y="473.5" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Weighted average</text>
+<path d="M901 414l8 -8h225l-8 8Z" fill="#749ecb" />
+<path d="M1126 414l8 -8v73l-8 8Z" fill="#184677" />
+<rect x="901" y="414" width="225" height="73" rx="0" fill="#2365ad" />
+<text x="1013.5" y="449.5" text-anchor="middle" font-weight="700" font-size="22" fill="#fff" letter-spacing="0" >Shared CNN</text>
+<text x="1013.5" y="473.5" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Updated weights</text>
+<path d="M300 450H341" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<circle cx="320" cy="450" r="4.4" fill="#e2ab29" />
+<path d="M574 450H616" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<circle cx="595" cy="450" r="4.4" fill="#e2ab29" />
+<path d="M853 450H897" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<circle cx="875" cy="450" r="4.4" fill="#e2ab29" />
+<text x="66" y="514" text-anchor="start" font-weight="400" font-size="18" fill="#435775" letter-spacing="0" >For the privacy experiment, clip gradients and add noise inside each client before the update leaves the site.</text>
+<path d="M1135 450H1184V174H1146" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#tip)"/>
+<text x="1128" y="180" text-anchor="end" font-weight="700" font-size="18" fill="#152e50" letter-spacing="0" >Next round</text>
+<rect x="34" y="581" width="1132" height="236" rx="14" fill="#eaf5ed" stroke="#9195a0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M1012 529V579" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="997" y="559" text-anchor="end" font-weight="700" font-size="17" fill="#152e50" letter-spacing="0" >After the final round</text>
+<circle cx="70" cy="609" r="13" fill="#152e50" />
+<text x="70" y="614" text-anchor="middle" font-weight="700" font-size="15" fill="white" letter-spacing="0" >3</text>
+<text x="92" y="615" text-anchor="start" font-weight="700" font-size="18" fill="#263e60" letter-spacing="0" >Compare all three models on each hospital’s local holdout.</text>
+<rect x="71" y="645" width="180" height="39" rx="5" fill="#2365ad" />
+<text x="161" y="671" text-anchor="middle" font-weight="700" font-size="20" fill="white" letter-spacing="0" >Local only</text>
+<path d="M251 664H283V717" fill="none" stroke="#152e50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="71" y="698" width="180" height="39" rx="5" fill="#6a4e9e" />
+<text x="161" y="724" text-anchor="middle" font-weight="700" font-size="20" fill="white" letter-spacing="0" >Shared</text>
+<path d="M251 717H283V717" fill="none" stroke="#152e50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="71" y="751" width="180" height="39" rx="5" fill="#0f776d" />
+<text x="161" y="777" text-anchor="middle" font-weight="700" font-size="20" fill="white" letter-spacing="0" >Adapted</text>
+<path d="M251 770H283V717" fill="none" stroke="#152e50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M283 717H325" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M328 683l8 -8h220l-8 8Z" fill="#68a9a3" />
+<path d="M548 683l8 -8v72l-8 8Z" fill="#0a524b" />
+<rect x="328" y="683" width="220" height="72" rx="0" fill="#0f776d" />
+<text x="438.0" y="718.0" text-anchor="middle" font-weight="700" font-size="22" fill="#fff" letter-spacing="0" >Site AUROC</text>
+<text x="438.0" y="742.0" text-anchor="middle" font-weight="400" font-size="18" fill="#fff" letter-spacing="0" >Same test patches</text>
+<path d="M557 717H601" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M707 646L814 720L707 797L600 720Z" fill="#82334b" />
+<path d="M703 639L810 713L703 789L596 713Z" fill="#b63761" />
+<text x="703" y="707" text-anchor="middle" font-weight="700" font-size="19" fill="white" letter-spacing="0" >Shared below</text>
+<text x="703" y="731" text-anchor="middle" font-weight="700" font-size="19" fill="white" letter-spacing="0" >local?</text>
+<path d="M768 682L880 663" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M769 747L880 766" fill="none" stroke="#152e50" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="825" y="655" text-anchor="middle" font-weight="700" font-size="15" fill="#b63761" letter-spacing="1.5" >YES</text>
+<text x="824" y="785" text-anchor="middle" font-weight="700" font-size="15" fill="#34774a" letter-spacing="1.5" >NO</text>
+<path d="M884 636l8 -8h237l-8 8Z" fill="#bd936a" />
+<path d="M1121 636l8 -8v65l-8 8Z" fill="#67390c" />
+<rect x="884" y="636" width="237" height="65" rx="0" fill="#965312" />
+<text x="1002.5" y="667.5" text-anchor="middle" font-weight="700" font-size="21" fill="#fff" letter-spacing="0" >Flag a loss</text>
+<text x="1002.5" y="691.5" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Check local recovery</text>
+<path d="M884 735l8 -8h237l-8 8Z" fill="#7fa98d" />
+<path d="M1121 735l8 -8v65l-8 8Z" fill="#245233" />
+<rect x="884" y="735" width="237" height="65" rx="0" fill="#34774a" />
+<text x="1002.5" y="766.5" text-anchor="middle" font-weight="700" font-size="21" fill="#fff" letter-spacing="0" >Report change</text>
+<text x="1002.5" y="790.5" text-anchor="middle" font-weight="400" font-size="17" fill="#fff" letter-spacing="0" >Include seed variation</text>
+<rect x="52" y="850" width="16" height="16" rx="2" fill="#2365ad" />
+<text x="77" y="864" text-anchor="start" font-weight="400" font-size="18" fill="#152e50" letter-spacing="0" >Training</text>
+<rect x="230" y="850" width="16" height="16" rx="2" fill="#0f776d" />
+<text x="255" y="864" text-anchor="start" font-weight="400" font-size="18" fill="#152e50" letter-spacing="0" >Processing</text>
+<rect x="424" y="850" width="16" height="16" rx="2" fill="#6a4e9e" />
+<text x="449" y="864" text-anchor="start" font-weight="400" font-size="18" fill="#152e50" letter-spacing="0" >Aggregation</text>
+<rect x="633" y="850" width="16" height="16" rx="2" fill="#b63761" />
+<text x="658" y="864" text-anchor="start" font-weight="400" font-size="18" fill="#152e50" letter-spacing="0" >Comparison</text>
+<rect x="853" y="850" width="16" height="16" rx="2" fill="#965312" />
+<text x="878" y="864" text-anchor="start" font-weight="400" font-size="18" fill="#152e50" letter-spacing="0" >Review</text>
+<rect x="1014" y="850" width="16" height="16" rx="2" fill="#34774a" />
+<text x="1039" y="864" text-anchor="start" font-weight="400" font-size="18" fill="#152e50" letter-spacing="0" >Reporting</text>
+</g></svg>
