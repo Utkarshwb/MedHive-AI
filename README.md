@@ -150,7 +150,7 @@ We will keep images, model weights and secrets out of Git. Each experiment will 
 **Tooling disclosure.** The team used OpenAI Codex to draft this proposal, draw the diagrams and check dataset documentation and references.
 
 ## Research references
-
+ 
 [1] P. Bandi et al., [“From Detection of Individual Metastases to Classification of Lymph Node Status at the Patient Level: The CAMELYON17 Challenge,”](https://pubmed.ncbi.nlm.nih.gov/30716025/) *IEEE Transactions on Medical Imaging*, 38(2), 550–560, 2019.
 
 [2] P. W. Koh et al., [“WILDS: A Benchmark of in-the-Wild Distribution Shifts,”](https://proceedings.mlr.press/v139/koh21a.html) *ICML*, 2021.
